@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 142" fill="none" stroke="#568887" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="mist">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".13" stop-color="white"/>
+      <stop offset=".92" stop-color="white"/>
+      <stop offset="1" stop-color="white" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="fade"><path fill="url(#mist)" stroke="none" d="M0 0h460v142H0z"/></mask>
+    <pattern id="ribs" width="3.5" height="1" patternUnits="userSpaceOnUse">
+      <path d="M0 0v1" stroke-width="1.2"/>
+    </pattern>
+    <pattern id="glass" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path d="M1 1v2" stroke-width="1.1"/>
+    </pattern>
+    <pattern id="floors" width="1" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 0h1" stroke-width="1.4"/>
+    </pattern>
+    <g id="pier" stroke-width="1.25">
+      <path d="M-9 101V0h4v101m10 0V0h4v101" fill="#edf3ee"/>
+      <path d="M-5 5H5v3H-5zm0 15H5v3H-5zm0 14H5v3H-5zm0 15H5v3H-5zm0 15H5v4H-5zm0 17H5v4H-5z" fill="#a2bfba"/>
+      <path d="M-12 101h24v4h-24z" fill="#faf9f6"/>
+    </g>
+  </defs>
+  <g mask="url(#fade)">
+    <circle cx="296" cy="69" r="41" fill="#f4e6c7" stroke="none"/>
+    <g stroke="#aac2bd" stroke-width=".8">
+      <path d="M0 106c40-3 66-25 94-22s50 7 82-1 38-3 65 2 32 8 46 6c37-5 42-11 76-9s40-14 68-14c19 0 32 8 43 10v39H0" fill="#e2ece7"/>
+      <path d="M268 107c62-2 74-16 94-15s32-4 62-9q23-1 36 5v28H268" fill="#ecf1ed"/>
+      <path d="M30 116V98h15V83h9v14h11V71h16v43m6 0V78h17V60l15 2v20h8v-9h13v41m24 0V58h13v9h15v17h6V64h10v51m36 0V90h9v-7h7v13h11v17" fill="#dfeae5"/>
+      <path d="M4 84h42m-26-6h30m51-51h18m-42 6h30m152 9h22m-8-5h17m100 1h57m-30-6h16"/>
+    </g>
+    <g fill="#faf9f6" stroke-width="1.1">
+      <path d="M56 115V90l11-3 13 3v25M67 87v28m-8-21v15m4-16v18"/>
+      <path d="M80 115V58l14-3 9 4v56M94 55v60M86 56v-4h9v3"/>
+      <path d="M84 61h7v50h-7z" fill="url(#ribs)" stroke="none"/>
+      <path d="M94 59l9 2v52h-9z" fill="#d6e6e0" stroke="none"/>
+      <path d="M112 115l15-91 16 91z"/>
+      <path d="M127 24v-7m0 14 3 80m-10-40v-8m14 9V62m-13 11h13m-15 6h17m-18 7h19m-20 6h20"/>
+      <path d="M127 44l10 65h-7z" fill="#bdd6d0" stroke="none"/>
+      <path d="M141 116V66h4V52h4v-4h10v4h4v63"/>
+      <path d="M148 57h12v48h-12z" fill="url(#glass)" stroke="none"/>
+      <path d="M172 115V56q1-31 11-31t11 31v59"/>
+      <path d="M174 96V56q1-29 9-29t9 29v40z" fill="url(#floors)" stroke="none"/>
+      <path d="M179 69V50l2-23m6 42V50l-2-23" stroke-width=".75"/>
+      <path d="M202 115V80l9-6h7V48l12 4v63"/>
+      <path d="M219 51v52h9V54z" fill="url(#ribs)" stroke="none"/>
+      <path d="M96 116V83h7V72h11v44m-9-40v16m3-16v16m3-16v16"/>
+      <path d="M126 116V94h12V81l12-4v38M138 85l12-4m-12 8 12-4m-12 8 12-4"/>
+      <path d="M157 116V77h7v-7h17v45m-16-45v45"/>
+      <path d="M168 73h10v38h-10z" fill="url(#glass)" stroke="none"/>
+      <path d="M186 116V89l11-3 10 3v26m-10-29v29m-7-23v22m3-23v20"/>
+      <path d="M209 116V95h16v-9h10v14h8V73h12v41m-9-37v27m3-27v27m3-27v27"/>
+      <path d="M8 116v-7h14v-4h17V93h10v22m22 0V97h17v18m2 0v-13h26V92h10v23m-13-7H95m0 3h18"/>
+      <path d="M278 58q4-1 6 3 2-5 7-6m-20-7q3-1 5 2 1-3 4-4m-33-12q3-1 5 2 1-3 4-4" fill="none"/>
+    </g>
+    <path d="M0 116h460v26H0" fill="#f4f5f2" stroke="none"/>
+    <path d="M0 116h460" stroke="#80a9a5"/>
+    <g stroke="#578987">
+      <path d="M130 112Q220 98 275 65Q313 86 373 16Q404 65 467 79" stroke-width="1.45"/>
+      <path d="M130 112Q220 100 268 65Q307 85 361 16Q386 60 467 78"/>
+      <g stroke-width=".85">
+        <path d="M179 103v6m15-10v8m14-12v11m12-15v14m11-18v17m10-21v20m9-24v23m8-28v27m7-31v30m19-31v29m8-28v27m9-28v27m9-30v29m10-33v32m10-38v37m11-46v45m11-55v54m34-57v53m12-41v40m12-31v30m13-24v23m14-17v16m15-12v10"/>
+      </g>
+      <path d="M120 113Q275 99 468 80l1 4Q272 104 120 115z" fill="#b1cdc6"/>
+      <path d="M236 105v11m3-11v11m70-18v18m4-19v19m112-28v28m5-28v28"/>
+      <use href="#pier" transform="translate(272 63) scale(.51)"/>
+      <use href="#pier" transform="translate(367 12)"/>
+    </g>
+    <g stroke="#8db0ac" stroke-width=".9">
+      <path d="M0 120h101m9 0h78m10 0h32m22 0h110m14 0h77M46 124h24m10 0h63m23 0h46m22 0h43m35 0h68m12 0h26M82 128h32m11 0h54m8 0h17m58 0h35m50 0h44m-272 4h25m14 0h11m186 0h15"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CRE Capital Markets &amp; Leverage Snapshot</title>
+  <meta name="description" content="Compare four U.S. rate benchmarks and explore how loan terms affect commercial real estate leverage and debt coverage.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/chart.js@4.4.9/dist/chart.umd.min.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.4"/></symbol>
+    <symbol id="i-date" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7.5 3v4m9-4v4M3 10h18"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 3v17h18M6.5 14.5l4.5-5 3.5 3.2L21 5.5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M2 6h4m4 0h12M2 12h12m4 0h4M2 18h6m4 0h10"/><circle cx="8" cy="6" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="18" r="2"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 4v6h6M4.4 9a8 8 0 1 1 .7 7"/></symbol>
+    <symbol id="i-multi" viewBox="0 0 24 24"><path d="M2 21h20M4 21V4a1 1 0 0 1 1-1h9v18m0-13h6v13M8 21v-4h2v4M7.5 6.5h.2m3 0h.2m-3.4 3.3h.2m3 0h.2M7.5 13h.2m3 0h.2m6.1-1h.2m-.2 3h.2"/></symbol>
+    <symbol id="i-industrial" viewBox="0 0 24 24"><path d="m2 9 10-6 10 6v12H2zm5 12V10.5h10V21M7 14h10M7 17.5h10"/></symbol>
+    <symbol id="i-sba" viewBox="0 0 24 24"><path d="M4 12v9h16v-9M3.5 4h17L22 9a3.4 3.4 0 0 1-6.7 0 3.3 3.3 0 0 1-6.6 0A3.4 3.4 0 0 1 2 9zM9 21v-6h6v6M9.5 4l-.8 5m5.8-5 .8 5"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="m4 15 12-12a2 2 0 0 1 3 0l2 2a2 2 0 0 1 0 3L9 20l-6 1zM14 5l5 5"/></symbol>
+  </svg>
+  <main>
+    <header class="masthead">
+      <h1>CRE Capital Markets <span>&amp; Leverage Snapshot</span></h1>
+      <div class="metadata">
+        <svg class="icon" aria-hidden="true"><use href="#i-date"/></svg>
+        <span id="updated">Loading rates…</span>
+        <span id="source" hidden></span>
+      </div>
+    </header>
+
+    <section id="market" aria-label="Rate benchmarks">
+      <div class="cards" id="cards"></div>
+      <div class="panel history">
+        <div class="section-bar">
+          <h2><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>Benchmark History</h2>
+          <div class="chart-actions">
+            <div class="timeframes" role="group" aria-label="Chart time range">
+              <button data-years="1" aria-pressed="false" aria-label="1 year">1Y</button>
+              <button data-years="3" aria-pressed="false" aria-label="3 years">3Y</button>
+              <button data-years="5" aria-pressed="true" aria-label="5 years">5Y</button>
+            </div>
+            <button id="download" title="Download chart data (CSV)" aria-label="Download chart data as CSV">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="plot">
+          <canvas id="history" role="img" aria-label="Historical benchmark rates"></canvas>
+          <p id="plot-error" hidden>The chart could not load. Use the download button for the underlying rates.</p>
+        </div>
+        <div id="legend" role="group" aria-label="Highlight a series. Select again to compare all."></div>
+      </div>
+    </section>
+    <p id="error" role="alert" hidden></p>
+
+    <section class="panel calculator" aria-labelledby="calc-title">
+      <div class="section-bar">
+        <h2 id="calc-title"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg>Debt Constant &amp; Leverage Check</h2>
+        <button id="reset"><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg>Reset</button>
+      </div>
+      <div class="presets" role="group" aria-label="Loan presets">
+        <button data-preset="multi" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-multi"/></svg>Stabilized Multifamily</button>
+        <button data-preset="industrial" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-industrial"/></svg>Industrial / Retail</button>
+        <button data-preset="sba" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-sba"/></svg>SBA / Owner-User</button>
+      </div>
+      <div class="sandbox">
+        <div class="terms">
+          <div class="rate-row">
+            <div>
+              <label for="benchmark">Benchmark</label>
+              <div class="field">
+                <select id="benchmark">
+                  <option value="DGS10">10-Yr Treasury</option>
+                  <option value="SOFR">SOFR</option>
+                  <option value="DPRIME">Prime Rate</option>
+                </select>
+                <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </div>
+            </div>
+            <div>
+              <label for="rate">All-in interest rate</label>
+              <label class="field rate-field" for="rate">
+                <input id="rate" type="number" step="0.01" min="0" max="100" inputmode="decimal" aria-label="All-in interest rate, percent. Edit to override the benchmark plus spread.">
+                <span aria-hidden="true">%</span>
+                <svg class="icon" aria-hidden="true"><use href="#i-edit"/></svg>
+              </label>
+            </div>
+          </div>
+          <button id="relink" hidden>Use benchmark + spread</button>
+          <div class="control">
+            <div><label for="spread">Lender spread</label><output for="spread" id="spread-value"></output></div>
+            <input type="range" id="spread" min="100" max="400" step="5" value="200">
+          </div>
+          <div class="control">
+            <div><label for="amort">Amortization period</label><output for="amort" id="amort-value"></output></div>
+            <input type="range" id="amort" min="15" max="30" value="25">
+          </div>
+          <div class="control">
+            <div><label for="ltv">Loan-to-value (LTV)</label><output for="ltv" id="ltv-value"></output></div>
+            <input type="range" id="ltv" min="40" max="80" value="65">
+          </div>
+          <div class="control">
+            <div><label for="cap">Going-in cap rate</label><output for="cap" id="cap-value"></output></div>
+            <input type="range" id="cap" min="3.50" max="9.50" step="0.05" value="5.75">
+          </div>
+        </div>
+
+        <div class="results" aria-live="polite" aria-atomic="true">
+          <div id="status"></div>
+          <p id="comparison"></p>
+          <dl class="metrics">
+            <div>
+              <dt>Annual mortgage constant <button class="info" data-tip="Annual debt service divided by loan principal. This includes both principal and interest on a fully amortizing loan." aria-label="About the annual mortgage constant"></button></dt>
+              <dd id="constant"></dd>
+            </div>
+            <div>
+              <dt>Year-1 cash-on-cash <button class="info" data-tip="The equity dividend rate is first-year cash flow after debt service divided by the initial equity investment." aria-label="About cash-on-cash return"></button></dt>
+              <dd id="equity"></dd>
+            </div>
+            <div>
+              <dt>Implied DSCR <button class="info" data-tip="The debt service coverage ratio divides net operating income by annual debt service. At 1.25×, income covers 125% of debt service." aria-label="About DSCR"></button></dt>
+              <dd id="dscr"></dd>
+            </div>
+            <div>
+              <dt>Max LTV at 1.25× DSCR <button class="info" data-tip="The theoretical loan-to-value limit from debt coverage alone. A result above 100% does not imply that financing is available." aria-label="About the maximum LTV"></button></dt>
+              <dd id="max-ltv"></dd>
+            </div>
+          </dl>
+          <div class="explanation">
+            <svg class="icon" aria-hidden="true"><use href="#i-info"/></svg>
+            <div><strong id="constraint"></strong><p id="reason"></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>For educational illustration only — not an appraisal, lending quote, or opinion of value. Rate data retrieved from <a href="https://fred.stlouisfed.org/" target="_blank" rel="noopener noreferrer">FRED</a>, Federal Reserve Bank of St. Louis (Board of Governors of the Federal Reserve System; Federal Reserve Bank of New York; Freddie Mac).</footer>
+  </main>
+  <div id="tip" role="tooltip" hidden></div>
+</body>
+</html>
