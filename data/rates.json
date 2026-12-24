@@ -1,17 +1,13 @@
 {
-  "lastUpdated": "2026-12-23T19:58:16.367Z",
+  "lastUpdated": "2026-12-24T19:58:59.716Z",
   "isSample": false,
   "series": {
     "DGS10": {
       "latest": 5.02,
-      "latestDate": "2026-12-21",
+      "latestDate": "2026-12-22",
       "change30d": 10,
-      "change1y": 86,
+      "change1y": 85,
       "observations": [
-        {
-          "date": "2021-12-23",
-          "value": 1.5
-        },
         {
           "date": "2021-12-27",
           "value": 1.48
@@ -4995,19 +4991,19 @@
         {
           "date": "2026-12-21",
           "value": 5.02
+        },
+        {
+          "date": "2026-12-22",
+          "value": 5.02
         }
       ]
     },
     "SOFR": {
-      "latest": 4.17,
-      "latestDate": "2026-12-22",
-      "change30d": 25,
-      "change1y": 49,
+      "latest": 4.19,
+      "latestDate": "2026-12-23",
+      "change30d": 27,
+      "change1y": 53,
       "observations": [
-        {
-          "date": "2021-12-23",
-          "value": 0.05
-        },
         {
           "date": "2021-12-27",
           "value": 0.05
@@ -9987,6 +9983,10 @@
         {
           "date": "2026-12-22",
           "value": 4.17
+        },
+        {
+          "date": "2026-12-23",
+          "value": 4.19
         }
       ]
     },
@@ -9996,10 +9996,6 @@
       "change30d": 25,
       "change1y": 50,
       "observations": [
-        {
-          "date": "2021-12-23",
-          "value": 3.25
-        },
         {
           "date": "2021-12-24",
           "value": 3.25
@@ -15083,15 +15079,11 @@
       ]
     },
     "MORTGAGE30US": {
-      "latest": 7.15,
-      "latestDate": "2026-12-17",
-      "change30d": 4,
-      "change1y": 93,
+      "latest": 7.21,
+      "latestDate": "2026-12-24",
+      "change30d": -7,
+      "change1y": 103,
       "observations": [
-        {
-          "date": "2021-12-23",
-          "value": 3.05
-        },
         {
           "date": "2021-12-30",
           "value": 3.11
@@ -16131,6 +16123,10 @@
         {
           "date": "2026-12-17",
           "value": 7.15
+        },
+        {
+          "date": "2026-12-24",
+          "value": 7.21
         }
       ]
     }
