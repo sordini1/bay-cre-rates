@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T19:58:59.716Z",
+  "lastUpdated": "2026-12-25T19:50:20.914Z",
   "isSample": false,
   "series": {
     "DGS10": {
@@ -9996,10 +9996,6 @@
       "change30d": 25,
       "change1y": 50,
       "observations": [
-        {
-          "date": "2021-12-24",
-          "value": 3.25
-        },
         {
           "date": "2021-12-27",
           "value": 3.25
