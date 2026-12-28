@@ -1,17 +1,13 @@
 {
-  "lastUpdated": "2026-12-25T19:50:20.914Z",
+  "lastUpdated": "2026-12-28T23:49:45.777Z",
   "isSample": false,
   "series": {
     "DGS10": {
-      "latest": 5.02,
-      "latestDate": "2026-12-22",
-      "change30d": 10,
-      "change1y": 85,
+      "latest": 5.04,
+      "latestDate": "2026-12-24",
+      "change30d": 13,
+      "change1y": 89,
       "observations": [
-        {
-          "date": "2021-12-27",
-          "value": 1.48
-        },
         {
           "date": "2021-12-28",
           "value": 1.49
@@ -4995,19 +4991,23 @@
         {
           "date": "2026-12-22",
           "value": 5.02
+        },
+        {
+          "date": "2026-12-23",
+          "value": 5.03
+        },
+        {
+          "date": "2026-12-24",
+          "value": 5.04
         }
       ]
     },
     "SOFR": {
-      "latest": 4.19,
-      "latestDate": "2026-12-23",
-      "change30d": 27,
-      "change1y": 53,
+      "latest": 4.22,
+      "latestDate": "2026-12-24",
+      "change30d": 28,
+      "change1y": 56,
       "observations": [
-        {
-          "date": "2021-12-27",
-          "value": 0.05
-        },
         {
           "date": "2021-12-28",
           "value": 0.05
@@ -9987,6 +9987,10 @@
         {
           "date": "2026-12-23",
           "value": 4.19
+        },
+        {
+          "date": "2026-12-24",
+          "value": 4.22
         }
       ]
     },
@@ -9996,10 +10000,6 @@
       "change30d": 25,
       "change1y": 50,
       "observations": [
-        {
-          "date": "2021-12-27",
-          "value": 3.25
-        },
         {
           "date": "2021-12-28",
           "value": 3.25
