@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T23:34:52.489Z",
+  "lastUpdated": "2026-12-31T20:55:39.914Z",
   "isSample": false,
   "series": {
     "DGS10": {
@@ -8,10 +8,6 @@
       "change30d": 13,
       "change1y": 95,
       "observations": [
-        {
-          "date": "2021-12-30",
-          "value": 1.52
-        },
         {
           "date": "2021-12-31",
           "value": 1.52
@@ -5003,15 +4999,11 @@
       ]
     },
     "SOFR": {
-      "latest": 4.21,
-      "latestDate": "2026-12-29",
-      "change30d": 23,
-      "change1y": 44,
+      "latest": 4.2,
+      "latestDate": "2026-12-30",
+      "change30d": 17,
+      "change1y": 49,
       "observations": [
-        {
-          "date": "2021-12-30",
-          "value": 0.05
-        },
         {
           "date": "2021-12-31",
           "value": 0.05
@@ -9991,6 +9983,10 @@
         {
           "date": "2026-12-29",
           "value": 4.21
+        },
+        {
+          "date": "2026-12-30",
+          "value": 4.2
         }
       ]
     },
@@ -10000,10 +9996,6 @@
       "change30d": 25,
       "change1y": 50,
       "observations": [
-        {
-          "date": "2021-12-30",
-          "value": 3.25
-        },
         {
           "date": "2021-12-31",
           "value": 3.25
@@ -15067,15 +15059,11 @@
       ]
     },
     "MORTGAGE30US": {
-      "latest": 7.21,
-      "latestDate": "2026-12-24",
-      "change30d": -7,
-      "change1y": 103,
+      "latest": 7.25,
+      "latestDate": "2026-12-31",
+      "change30d": 4,
+      "change1y": 110,
       "observations": [
-        {
-          "date": "2021-12-30",
-          "value": 3.11
-        },
         {
           "date": "2022-01-06",
           "value": 3.22
@@ -16115,6 +16103,10 @@
         {
           "date": "2026-12-24",
           "value": 7.21
+        },
+        {
+          "date": "2026-12-31",
+          "value": 7.25
         }
       ]
     }
