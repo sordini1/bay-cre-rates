@@ -1,17 +1,13 @@
 {
-  "lastUpdated": "2026-12-31T20:55:39.914Z",
+  "lastUpdated": "2027-01-01T21:20:34.399Z",
   "isSample": false,
   "series": {
     "DGS10": {
-      "latest": 5.07,
-      "latestDate": "2026-12-29",
+      "latest": 5.06,
+      "latestDate": "2026-12-30",
       "change30d": 13,
-      "change1y": 95,
+      "change1y": 92,
       "observations": [
-        {
-          "date": "2021-12-31",
-          "value": 1.52
-        },
         {
           "date": "2022-01-03",
           "value": 1.63
@@ -4995,6 +4991,10 @@
         {
           "date": "2026-12-29",
           "value": 5.07
+        },
+        {
+          "date": "2026-12-30",
+          "value": 5.06
         }
       ]
     },
@@ -5004,10 +5004,6 @@
       "change30d": 17,
       "change1y": 49,
       "observations": [
-        {
-          "date": "2021-12-31",
-          "value": 0.05
-        },
         {
           "date": "2022-01-03",
           "value": 0.05
@@ -9996,10 +9992,6 @@
       "change30d": 25,
       "change1y": 50,
       "observations": [
-        {
-          "date": "2021-12-31",
-          "value": 3.25
-        },
         {
           "date": "2022-01-03",
           "value": 3.25
